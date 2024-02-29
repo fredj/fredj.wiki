@@ -7,11 +7,15 @@ https://geoblocks.github.io/edittrack/schm.html?trackId=1250755006
 
 Started around 2018 for the swiss rando association.
 They needed a tool to let the users plan there next hiking.
+We developed what will later become edittrack.
 
-A couple of years later, Guillaume extracted the code from the project to a standalone library because
-he needed this functionality for a personal project.
+A couple of years later, Guillaume extracted the code from the project into a standalone library because
+he needed the functionalities for a personal project.
 
-Until 2022, the project was inactive but we started to use it again 
+
+Until 2022, the project was inactive but we started to use it again for one of our biggest GIS project in switzerland: schweizmobil
+We were in the process of rewriting there's website and they also needed a tool to let the users draw tracks.
+The already had a similar functionality but the code was very hard to maintain.
 
 # Architecture
 
