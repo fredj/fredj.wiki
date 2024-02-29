@@ -1,6 +1,6 @@
 # What is it?
 
-edittrack is a javascript library to manage a track; a single line connected to control points.
+edittrack is a javascript library developed at camptocamp to manage a track; a single line connected to control points.
 https://geoblocks.github.io/edittrack/schm.html?trackId=1250755006
 
 As we will see later, the library is currently used exclusively for outdoor activities: hikings, velo, mountainbike, ...
