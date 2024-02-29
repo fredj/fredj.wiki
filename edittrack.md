@@ -10,7 +10,7 @@ But there's nothing preventing for other usage were you have to follow routes wi
 
 Started around 2018 for the swiss rando association.
 They needed a tool to let the users plan there next hiking.
-We developed what will later become edittrack.
+We developed inside there project what will later become edittrack.
 
 A couple of years later, Guillaume extracted the code from the project into a standalone library because
 he needed the functionalities for a personal project.
