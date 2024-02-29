@@ -32,15 +32,22 @@ provide once again a tool to let the users draw tracks.
 The core of the code handles control points and segments between them.
 
 ## Interactions: draw, modify, remove
+Via the interactions, the user can draw, move and delete control points.
 
  - Create new control points with click: adds a new points at the end of the track
  - Draw a segment: create a new point on the segment at this location
+ - Click on a point: remove the point and re-compute the segment between the adjacent points
 
 ## Routers
+To compute the route between to points (we call it snapping to the network), we have developed two routers. One using OSRM and the other one using GraphHopper.
 
+There jobs is to connect to an existing OSRM or GraphHopper server and to compute the best path between the points, and give the line back to edittrack.
 
+Because it was needed by schweizmobil, the snapping is optional and is only triggered if both points are close enough to a road.
 
 ## Profiler
+
+
 
 
 # Future
