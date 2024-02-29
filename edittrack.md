@@ -51,6 +51,10 @@ So we need to get the elevation values for all the points of the lines. We have 
  - directly from the router result if the backend supports 3d coordinates
  - by fetching the data from a swisstopo webservice
 
+## History Manager
+Finally, edittracks come with a simple history manager that let the user undo and redo their actions.
+
+
 # Future
 
 We are currently working on the multiple line support for swiss rando. There need if to be able to plan tracks that spans to multiple locations: you start at one location, the take a bus, hop off and continue walking
