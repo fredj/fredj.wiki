@@ -3,6 +3,9 @@
 edittrack is a javascript library to manage a track; a single line connected to control points.
 https://geoblocks.github.io/edittrack/schm.html?trackId=1250755006
 
+As we will see later, the library is currently used exclusively for outdoor activities: hikings, velo, mountainbike, ...
+But there's nothing preventing for other usage were you have to follow routes with defined via points.
+
 # History of the project
 
 Started around 2018 for the swiss rando association.
@@ -26,8 +29,17 @@ provide once again a tool to let the users draw tracks.
 
 ## Control points and segments
 
+The core of the code handles control points and segments between them.
+
 ## Interactions: draw, modify, remove
+
+ - Create new control points with click: adds a new points at the end of the track
+ - Draw a segment: create a new point on the segment at this location
+
 ## Routers
+
+
+
 ## Profiler
 
 
