@@ -1,4 +1,9 @@
+# What is it?
+
 # History of the project
+
+Started around 2018 for the swiss rando association.
+They needed a tool to let the users plan there next hiking.
 
 # Architecture
 
