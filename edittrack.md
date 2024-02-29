@@ -46,9 +46,10 @@ There jobs is to connect to an existing OSRM or GraphHopper server and to comput
 Because it was needed by schweizmobil, the snapping is optional and is only triggered if both points are close enough to a road.
 
 ## Profiler
-
-
-
+For both schweizmobil and sww projects, the customers wanted to have an elevation profile displayed in the interface.
+So we need to get the elevation values for all the points of the lines. We have introduced a profiler that computes this from the line:
+ - directly from the router result if the backend supports 3d coordinates
+ - by fetching the data from a swisstopo webservice
 
 # Future
 
